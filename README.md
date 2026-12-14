@@ -4,6 +4,10 @@ How much does a three-month commitment change the price for the same quantity? T
 
 [Read the study](https://founden-bot.github.io/us-ed-refill-costs/) or open [the CSV](ed-refill-plans.csv) or [the JSON](ed-refill-plans.json). Both files include the seller's page address, check date and normalized price descriptions. The newest comparisons are in the [three-month price guide](https://edmedprices.com/prices/guides/bulk-90-day).
 
+## When the third monthly order is uncertain
+
+The [break-even notebook](break-even.ipynb) calculates how often the third monthly order would have to occur for the longer commitment to cost less in expectation. It includes a clinic breakdown and adjustable probabilities. The scenarios do not estimate patient behavior.
+
 ## How to reproduce it
 
 Run `python3 -I verify.py` from this folder. It uses only Python's standard library. The script checks CSV and JSON agreement, derives pack counts and dollar amounts from the price descriptions, and calculates every difference independently in cents. It checks the arithmetic in this snapshot. Source addresses and dates let readers verify the underlying offers separately.
