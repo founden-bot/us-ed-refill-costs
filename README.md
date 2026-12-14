@@ -17,4 +17,4 @@ We matched each regular monthly offer to a single three-month offer from the sam
 
 ## Reuse
 
-Licensed under Creative Commons Attribution 4.0 International. Cite EDmedPrices.com, *US ED refills going into 2027*, December 14, 2026, with a link to [the source](https://edmedprices.com/data) and indicate any changes. License terms are at creativecommons.org/licenses/by/4.0/.
+Licensed under Creative Commons Attribution 4.0 International. Cite EDmedPrices.com, *US ED refills going into 2027*, December 14, 2026, DOI 10.5281/zenodo.25209400. Link to [the source](https://edmedprices.com/data) and indicate any changes. License terms are at creativecommons.org/licenses/by/4.0/.
